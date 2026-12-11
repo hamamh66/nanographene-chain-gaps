@@ -1,0 +1,15 @@
+{
+  "title": "Nanographene chain gaps from monomer contact vectors and trimer spectra",
+  "description": "Code and data for computing the single-particle band gaps of alternating nanographene chains assembled from benzenoid monomers with two zero modes, from the contact vectors of the isolated monomer and from finite dimer and trimer spectra. Includes the complete computational notebook, the survey of 1411 chains, the 520 matched pairs, benchmark geometries, the junction-strength robustness certificate and the finite-fragment recovery tables.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["nanographene", "triangulene", "zero modes", "tight-binding model", "band gap", "flat bands"],
+  "access_right": "open"
+}

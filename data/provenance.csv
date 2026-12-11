@@ -1,0 +1,8 @@
+tag,chain_id,monomer,source,period_x,period_y,junction1_atoms,junction2_atoms,dimer1_id,dimer2_id,bond_length_unit,file
+pair8_X,9faa1e0a1c12,R8-06,"library monomer, enumerated chain (model structure)",-8.660253518922193,1.6665024027417985e-07,0-58,22(next cell)-62,545a70abcebd,e6d25772937a,C-C bond,geometries/pair8_X.csv
+pair8_Y,ea4c3cb0857c,R8-06,"library monomer, enumerated chain (model structure)",-14.722431441628824,-10.500000000000002,0-58,30(next cell)-54,545a70abcebd,e6d25772937a,C-C bond,geometries/pair8_Y.csv
+pair7_X,e6636942c214,R7-01,"library monomer, enumerated chain (model structure)",-8.660252807568877,3.3306690738754696e-16,0-28,14(next cell)-42,07cb41c26553,0ff087abf186,C-C bond,geometries/pair7_X.csv
+pair7_Y,63cd7d787ce5,R7-01,"library monomer, enumerated chain (model structure)",-13.856404807568879,-9.0,0-28,26(next cell)-54,07cb41c26553,0ff087abf186,C-C bond,geometries/pair7_Y.csv
+benchmark_triangulene,0b1c9ef8bfb5,triangulene,reconstructed from Maamoon et al. (2026); only chain passing the geometric screen,-6.062177403784439,-10.499999633925318,0-42,12(next cell)-22,2f72a8f65201,2f72a8f65201,C-C bond,geometries/benchmark_triangulene.csv
+benchmark_dibenzotriangulene,156f984b01ca,DBT,reconstructed from Maamoon et al. (2026); only chain linked through majority sites at both junctions,-19.05255880756888,1.1102230246251565e-15,1-31,29(next cell)-59,0a28fef62db2,0a28fef62db2,C-C bond,geometries/benchmark_dibenzotriangulene.csv
+benchmark_olympicene,51c2a4fac834,olympicene,reconstructed from Maamoon et al. (2026); only chain passing the geometric screen,-12.124354807568878,5.551115123125783e-16,0-19,17(next cell)-36,c4376454e738,c4376454e738,C-C bond,geometries/benchmark_olympicene.csv

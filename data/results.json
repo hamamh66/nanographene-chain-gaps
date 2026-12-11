@@ -1,0 +1,590 @@
+{
+ "summary": {
+  "n_chains": 1411,
+  "n_monomers": 66,
+  "valid_constructions": 4954,
+  "spectral_fingerprints": 1411,
+  "fingerprints_shared_by_several_structures": 0,
+  "structures_with_several_fingerprints": 0,
+  "gap_min_meV": 0.277,
+  "gap_max_meV": 378.3,
+  "grid201_vs_refined_max_meV": 0.0,
+  "direct_minus_indirect_max_meV": 4.81,
+  "n_indirect_more_than_1meV_below_direct": 88,
+  "n_negative_indirect": 0,
+  "corr_closed": 0.99964,
+  "bound_max_meV": 1.45,
+  "bound_holds": true,
+  "t2_effect_max_meV": 8.2,
+  "min_su": 0.07,
+  "mono_gap_min_eV": 0.72,
+  "mono_gap_max_eV": 1.93,
+  "by_class": {
+   "maj-maj": {
+    "n": 40,
+    "MAE": 4.44,
+    "max": 10.3
+   },
+   "maj-min": {
+    "n": 74,
+    "MAE": 1.27,
+    "max": 5.8
+   },
+   "min-maj": {
+    "n": 200,
+    "MAE": 1.42,
+    "max": 6.0
+   },
+   "min-min": {
+    "n": 1097,
+    "MAE": 1.1,
+    "max": 9.2
+   }
+  },
+  "by_rings": {
+   "6": {
+    "monomers": 1,
+    "chains": 1,
+    "MAE": 3.19,
+    "max": 3.2
+   },
+   "7": {
+    "monomers": 2,
+    "chains": 23,
+    "MAE": 1.66,
+    "max": 3.4
+   },
+   "8": {
+    "monomers": 11,
+    "chains": 211,
+    "MAE": 1.37,
+    "max": 10.1
+   },
+   "9": {
+    "monomers": 52,
+    "chains": 1176,
+    "MAE": 1.22,
+    "max": 10.3
+   }
+  },
+  "corr_err_ratio": 0.224,
+  "confusion_10meV": {
+   "both_below": 100,
+   "tb_below_only": 3,
+   "closed_below_only": 1,
+   "both_above": 1307
+  }
+ },
+ "stats": {
+  "two_hopping": {
+   "label": "Two-hopping model from dimer splittings",
+   "MAE": 90.65,
+   "median": 73.0,
+   "max": 402.7,
+   "MAE_monomer_weighted": 96.97
+  },
+  "dimer_regression": {
+   "label": "Regression on dimer levels (held-out monomers)",
+   "MAE": 31.36,
+   "median": 23.03,
+   "max": 219.1,
+   "MAE_monomer_weighted": 31.89
+  },
+  "group_median": {
+   "label": "Median over chains with identical dimers (lower reference)",
+   "MAE": 2.04,
+   "median": 0.0,
+   "max": 103.5,
+   "MAE_monomer_weighted": 2.16
+  },
+  "closed_nn": {
+   "label": "Closed form, nearest-neighbour zero modes",
+   "MAE": 15.66,
+   "median": 12.13,
+   "max": 157.7,
+   "MAE_monomer_weighted": 16.08
+  },
+  "closed": {
+   "label": "Closed form (Proposition 1)",
+   "MAE": 1.25,
+   "median": 0.89,
+   "max": 10.3,
+   "MAE_monomer_weighted": 1.37
+  },
+  "proj_chiral": {
+   "label": "Projected chiral model, full junction matrices",
+   "MAE": 1.15,
+   "median": 0.76,
+   "max": 10.3,
+   "MAE_monomer_weighted": 1.22
+  },
+  "proj_exact": {
+   "label": "Frontier projection of the full Hamiltonian",
+   "MAE": 1.06,
+   "median": 0.72,
+   "max": 10.2,
+   "MAE_monomer_weighted": 1.15
+  }
+ },
+ "pairs": {
+  "n": 520,
+  "monomers": 47,
+  "identical": 28,
+  "identical_monomers": 26,
+  "tolerance_only": 492,
+  "max_contrast_all_meV": 228.3,
+  "max_contrast_identical_meV": 207.0,
+  "identical_certified_above_threshold": 28,
+  "identical_certificate_vs_tb_max_excess_meV": 3.39,
+  "groups_with_identical_dimers": 37,
+  "chains_in_such_groups": 74,
+  "largest_half_range_meV": 103.5,
+  "in_groups_MAE_group_median_meV": 38.9,
+  "in_groups_MAE_closed_meV": 1.23,
+  "in_groups_MAE_two_hopping_meV": 72.0,
+  "group_sizes": {
+   "1": 1337,
+   "2": 37
+  }
+ },
+ "library_by_rings": {
+  "6": 1,
+  "7": 2,
+  "8": 11,
+  "9": 52
+ },
+ "pair8": {
+  "X": {
+   "chain_id": "9faa1e0a1c12",
+   "a": 122.6,
+   "b": 101.3,
+   "su": 0.296,
+   "sv": 0.205,
+   "closed": 6.8,
+   "bound": 0.16,
+   "proj_chiral": 6.7,
+   "proj_exact": 6.7,
+   "tb_direct": 6.44,
+   "tb_indirect": 6.44,
+   "k_direct_over_pi": 0.0,
+   "dimer1_centred": [
+    -121.78,
+    -0.11,
+    0.43,
+    121.46
+   ],
+   "dimer2_centred": [
+    -99.98,
+    -0.42,
+    -0.03,
+    100.42
+   ],
+   "dimer_ids": [
+    "545a70abcebd",
+    "e6d25772937a"
+   ],
+   "carbons": 32,
+   "cls": "min-min",
+   "weight_not_engaged_by_junction1": 0.94,
+   "weight_share_near_junction1": 0.056,
+   "weight_share_near_junction2": 0.071
+  },
+  "Y": {
+   "chain_id": "ea4c3cb0857c",
+   "a": 122.6,
+   "b": 101.3,
+   "su": 1.0,
+   "sv": 0.994,
+   "closed": 198.2,
+   "bound": 0.16,
+   "proj_chiral": 198.1,
+   "proj_exact": 198.0,
+   "tb_direct": 195.86,
+   "tb_indirect": 195.86,
+   "k_direct_over_pi": 0.0,
+   "dimer1_centred": [
+    -121.78,
+    -0.11,
+    0.43,
+    121.46
+   ],
+   "dimer2_centred": [
+    -99.98,
+    -0.42,
+    -0.03,
+    100.42
+   ],
+   "dimer_ids": [
+    "545a70abcebd",
+    "e6d25772937a"
+   ],
+   "carbons": 32,
+   "cls": "min-min",
+   "weight_not_engaged_by_junction1": 0.935,
+   "weight_share_near_junction1": 0.057,
+   "weight_share_near_junction2": 0.477
+  },
+  "monomer": "R8-06",
+  "contrast": 189.4,
+  "lower_bound": 94.71,
+  "certified": 191.0,
+  "matching": "same order",
+  "robustness": {
+   "t2": [
+    [
+     0.0,
+     6.4,
+     195.9
+    ],
+    [
+     0.07,
+     6.4,
+     195.9
+    ],
+    [
+     0.14,
+     6.5,
+     195.6
+    ],
+    [
+     0.21,
+     6.5,
+     195.3
+    ]
+   ],
+   "t3": [
+    [
+     0.21,
+     2.7,
+     97.1
+    ],
+    [
+     0.42,
+     6.4,
+     195.9
+    ],
+    [
+     0.63,
+     10.0,
+     279.9
+    ]
+   ],
+   "lam_grid": {
+    "lams": [
+     0.7,
+     0.85,
+     1.0,
+     1.15
+    ],
+    "X": [
+     [
+      4.6,
+      5.1,
+      5.5,
+      5.8
+     ],
+     [
+      5.0,
+      5.5,
+      6.0,
+      6.4
+     ],
+     [
+      5.3,
+      5.9,
+      6.4,
+      6.9
+     ],
+     [
+      5.5,
+      6.2,
+      6.8,
+      7.3
+     ]
+    ],
+    "Y": [
+     [
+      137.8,
+      159.8,
+      166.5,
+      168.0
+     ],
+     [
+      139.1,
+      167.0,
+      190.1,
+      200.2
+     ],
+     [
+      139.5,
+      168.3,
+      195.9,
+      219.5
+     ],
+     [
+      139.6,
+      168.8,
+      197.3,
+      224.4
+     ]
+    ]
+   },
+   "contrast_min": 133.20000000000002,
+   "contrast_max": 217.1
+  }
+ },
+ "pair7": {
+  "X": {
+   "chain_id": "e6636942c214",
+   "a": 138.7,
+   "b": 85.8,
+   "su": 0.439,
+   "sv": 0.439,
+   "closed": 21.4,
+   "bound": 0.51,
+   "proj_chiral": 21.0,
+   "proj_exact": 20.8,
+   "tb_direct": 19.77,
+   "tb_indirect": 19.77,
+   "k_direct_over_pi": 0.0,
+   "dimer1_centred": [
+    -138.17,
+    0.06,
+    0.64,
+    137.48
+   ],
+   "dimer2_centred": [
+    -81.56,
+    -3.83,
+    -3.24,
+    88.63
+   ],
+   "dimer_ids": [
+    "07cb41c26553",
+    "0ff087abf186"
+   ],
+   "carbons": 28,
+   "cls": "min-min",
+   "weight_not_engaged_by_junction1": 0.939,
+   "weight_share_near_junction1": 0.095,
+   "weight_share_near_junction2": 0.128
+  },
+  "Y": {
+   "chain_id": "63cd7d787ce5",
+   "a": 138.7,
+   "b": 85.8,
+   "su": 0.926,
+   "sv": 0.926,
+   "closed": 126.6,
+   "bound": 0.51,
+   "proj_chiral": 126.3,
+   "proj_exact": 125.9,
+   "tb_direct": 124.26,
+   "tb_indirect": 124.26,
+   "k_direct_over_pi": 0.0,
+   "dimer1_centred": [
+    -138.17,
+    0.06,
+    0.64,
+    137.48
+   ],
+   "dimer2_centred": [
+    -81.56,
+    -3.83,
+    -3.24,
+    88.63
+   ],
+   "dimer_ids": [
+    "07cb41c26553",
+    "0ff087abf186"
+   ],
+   "carbons": 28,
+   "cls": "min-min",
+   "weight_not_engaged_by_junction1": 0.914,
+   "weight_share_near_junction1": 0.108,
+   "weight_share_near_junction2": 0.364
+  },
+  "monomer": "R7-01",
+  "contrast": 104.5,
+  "lower_bound": 52.24,
+  "certified": 104.1,
+  "matching": "same order",
+  "robustness": {
+   "t2": [
+    [
+     0.0,
+     20.0,
+     124.6
+    ],
+    [
+     0.07,
+     19.8,
+     124.3
+    ],
+    [
+     0.14,
+     19.0,
+     123.1
+    ],
+    [
+     0.21,
+     17.7,
+     121.2
+    ]
+   ],
+   "t3": [
+    [
+     0.21,
+     7.2,
+     65.1
+    ],
+    [
+     0.42,
+     19.8,
+     124.3
+    ],
+    [
+     0.63,
+     35.4,
+     175.3
+    ]
+   ],
+   "lam_grid": {
+    "lams": [
+     0.7,
+     0.85,
+     1.0,
+     1.15
+    ],
+    "X": [
+     [
+      14.0,
+      15.8,
+      17.2,
+      18.5
+     ],
+     [
+      15.0,
+      17.0,
+      18.7,
+      20.2
+     ],
+     [
+      15.6,
+      17.8,
+      19.8,
+      21.4
+     ],
+     [
+      16.1,
+      18.5,
+      20.6,
+      22.4
+     ]
+    ],
+    "Y": [
+     [
+      87.3,
+      100.5,
+      111.3,
+      119.9
+     ],
+     [
+      90.7,
+      105.9,
+      119.2,
+      130.4
+     ],
+     [
+      92.8,
+      109.3,
+      124.3,
+      137.5
+     ],
+     [
+      94.3,
+      111.7,
+      127.7,
+      142.3
+     ]
+    ]
+   },
+   "contrast_min": 73.3,
+   "contrast_max": 119.9
+  }
+ },
+ "model_gaps_meV": {
+  "0": 0.0,
+  "30": 20.0,
+  "60": 72.82,
+  "90": 120.0
+ },
+ "triangulene_minority_sites": 3,
+ "triangulene_minority_mismatch": [
+  0.75
+ ],
+ "DBT_minority_sites": 5,
+ "DBT_minority_mismatch": [
+  0.01,
+  0.445,
+  0.545,
+  0.644,
+  0.799,
+  0.872
+ ],
+ "benchmark_uniqueness": {
+  "triangulene_classes": 1,
+  "DBT_classes": 8,
+  "DBT_majority_majority_classes": 1,
+  "olympicene_classes": 1
+ },
+ "olympicene_dimer_splitting_eV": 0.2372,
+ "olympicene_minority_dimer_splittings_eV": [
+  0.1052,
+  0.1583,
+  0.1596,
+  0.2372,
+  0.238
+ ],
+ "benchmarks": [
+  {
+   "chain": "[3]-triangulene",
+   "a": 156.45357558608356,
+   "b": 156.45357558608356,
+   "su": 0.866025403784439,
+   "sv": 0.8660254037844385,
+   "closed": 156.4535755860836,
+   "bound": 1.4533899784167905,
+   "proj_exact": 155.3635331022709,
+   "tb_direct": 153.26075313775664,
+   "tb_indirect": 153.2607531377526,
+   "two_hopping": 5.218048215738236e-12
+  },
+  {
+   "chain": "dibenzotriangulene",
+   "a": 221.75431158807845,
+   "b": 221.75431158807947,
+   "su": 0.6877749623785899,
+   "sv": 0.6877749623785896,
+   "closed": 121.55508548934797,
+   "bound": 1.967230918869809e-14,
+   "proj_exact": 121.55508548934793,
+   "tb_direct": 128.22747879133308,
+   "tb_indirect": 128.2274787913342,
+   "two_hopping": 1.559863349598345e-11
+  },
+  {
+   "chain": "olympicene",
+   "a": 119.70775386223056,
+   "b": 119.70775386223045,
+   "su": null,
+   "sv": null,
+   "closed": 2.220446049250313e-13,
+   "bound": 0.0,
+   "proj_exact": 2.7755575615628914e-13,
+   "tb_direct": 1.3600232051658168e-12,
+   "tb_indirect": 1.3600232051658168e-12,
+   "two_hopping": 3.913536161803677e-12
+  }
+ ]
+}
