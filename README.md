@@ -1,5 +1,7 @@
 # Nanographene chain gaps from monomer contact vectors and trimer spectra
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25078851.svg)](https://doi.org/10.5281/zenodo.25078851)
+
 This repository provides the code and data for computing the single-particle band gaps of alternating nanographene chains assembled from benzenoid monomers with two zero modes. It accompanies the article *When Dimer Spectra Fail: Recovering Nanographene Chain Gaps from Trimer Spectra*.
 
 Two chains assembled from structurally identical dimers can have very different gaps. The missing information is the relative orientation of the zero-mode combinations engaged at the two contacts of each monomer. The notebook computes these contact vectors from the isolated monomer, predicts the chain gap in closed form, and compares the prediction with the direct gap of the full tight-binding chain. It also recovers the same information from the spectra of two complementary finite trimers.
@@ -27,7 +29,7 @@ The notebook runs in Jupyter or Google Colab with Python 3 and the packages in `
 
 ## Citation
 
-If you use this code or data, please cite the archived release (see `CITATION.cff`).
+If you use this code or data, please cite the archived release: Habib Hamam, *Nanographene chain gaps from monomer contact vectors and trimer spectra*, Zenodo, 2026, https://doi.org/10.5281/zenodo.25078851 (see also `CITATION.cff`).
 
 ## Licence
 
